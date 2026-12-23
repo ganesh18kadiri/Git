@@ -1,1 +1,1 @@
-inventory file
+updated inventory file
